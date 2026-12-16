@@ -28,11 +28,13 @@ NAVIGATION_LINKS = {
     "en": (
         ("/#books", "Books"),
         ("/cooperation/", "Work together"),
+        ("/about/", "About"),
         ("/blog/", "Blog"),
     ),
     "pl": (
         ("/pl/#ksiazki", "Książki"),
         ("/pl/wspolpraca/", "Współpraca"),
+        ("/pl/o-nas/", "O nas"),
         ("/pl/blog/", "Blog"),
     ),
 }

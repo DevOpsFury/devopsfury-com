@@ -27,13 +27,13 @@ EXTRA_HEAD_DATA = '<link rel="stylesheet" href="/assets/css/site.css">'
 NAVIGATION_LINKS = {
     "en": (
         ("/#books", "Books"),
-        ("/cooperation/", "Work together"),
+        ("/cooperation/", "For Organizations"),
         ("/about/", "About"),
         ("/blog/", "Blog"),
     ),
     "pl": (
         ("/pl/#ksiazki", "Książki"),
-        ("/pl/wspolpraca/", "Współpraca"),
+        ("/pl/wspolpraca/", "Dla organizacji"),
         ("/pl/o-nas/", "O nas"),
         ("/pl/blog/", "Blog"),
     ),

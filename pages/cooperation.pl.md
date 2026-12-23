@@ -6,94 +6,76 @@
 .. type: text
 -->
 
-# Sprawdź, co ogranicza skuteczność Twojej organizacji technologicznej
+# Diagnoza skuteczności organizacji technologicznej
 
-**Diagnoza skuteczności organizacji technologicznej** pomaga ustalić, co utrudnia niezawodne działanie i przewidywalne dostarczanie oprogramowania — i co warto poprawić w pierwszej kolejności.
-
-Pilotaż obejmuje wszystkie pięć obszarów diagnozy i jest przeznaczony dla **jednego zespołu do 10 osób**. Diagnoza trwa orientacyjnie **2–4 tygodnie**. Otrzymujesz raport PDF, priorytety, propozycję pierwszych kroków oraz trzy spotkania kontrolne po 30, 60 i 90 dniach.
+Ustal, co utrudnia niezawodne działanie i przewidywalne dostarczanie oprogramowania — i zdecyduj, co warto poprawić w pierwszej kolejności. Diagnoza jest przeznaczona dla jednego zespołu do 10 osób i pomaga liderom technologicznym podejmować decyzje na podstawie konkretnych ustaleń.
 
 <p class="cooperation-cta"><a href="https://calendar.app.google/jxUYtBSg3hKKfvJ46" target="_blank">Umów bezpłatną rozmowę wstępną</a></p>
 
-Podczas rozmowy omówimy Twoją sytuację i sprawdzimy, czy pilotaż odpowiada na Twoje potrzeby. Rozmowa jest bezpłatna i nie zobowiązuje do rozpoczęcia współpracy. Nie jest pełną konsultacją.
+# Czy to brzmi znajomo?
 
-# Czy to sytuacja, z którą mierzy się Twoja organizacja?
+Diagnoza może pomóc, gdy awarie wypierają zaplanowaną pracę, trudno przewidzieć terminy dostarczania, niejasna jest odpowiedzialność albo zespoły mierzą się z silosami wiedzy, narastającym długiem technicznym lub długotrwałym przeciążeniem.
 
-Diagnoza może być pomocna, jeśli awarie regularnie wypierają zaplanowaną pracę, trudno przewidzieć terminy dostarczania zmian albo nie wiadomo, kto odpowiada za systemy i decyzje.
+Jest przeznaczona dla CTO, VP Engineering, dyrektorów i menedżerów inżynierii, liderów DevOps, SRE i Platform Engineering oraz właścicieli firm technologicznych, którzy chcą lepiej zrozumieć sposób pracy i ustalić priorytety z zespołem.
 
-Warto się jej przyjrzeć także wtedy, gdy wiedza jest skupiona w kilku osobach, dług techniczny narasta, zespoły są przeciążone albo trudno powiązać inwestycje techniczne z celami biznesowymi. To możliwe sygnały, a nie założenia na temat Twojej organizacji. Diagnoza pomaga ustalić, które z nich mają znaczenie.
+To nie jest audyt kodu, bezpieczeństwa ani infrastruktury, ocena pracowników, wybór narzędzi ani szukanie winnych. Diagnoza zawiera rekomendacje; wdrożenie zmian nie jest częścią usługi.
 
-# Dla kogo?
+# Co diagnozujemy?
 
-Pilotaż jest przeznaczony dla CTO, VP Engineering, dyrektorów i menedżerów inżynierii, liderów DevOps, SRE i Platform Engineering oraz właścicieli firm technologicznych odpowiedzialnych za skuteczność zespołów.
+Przyglądamy się pięciu obszarom w kontekście Twojej organizacji:
 
-To propozycja dla osób, które chcą lepiej zrozumieć sposób pracy organizacji i ustalić z zespołem, co warto usprawnić.
-
-### Kiedy to nie będzie właściwe rozwiązanie?
-
-To nie jest audyt kodu, bezpieczeństwa ani infrastruktury. Diagnoza nie służy też ocenie pracowników, wyborowi konkretnego narzędzia ani szukaniu winnych. Obejmuje rozpoznanie sytuacji i rekomendacje — wdrożenie zmian nie jest częścią pilotażu.
-
-# Co obejmuje diagnoza?
-
-Przyglądamy się wszystkim pięciu obszarom, uwzględniając kontekst Twojej organizacji:
-
-1. **Niezawodność i ryzyko operacyjne** — jak organizacja rozpoznaje ryzyka, reaguje na awarie i wyciąga wnioski z zakłóceń.
-2. **Dostarczanie oprogramowania i przepływ pracy** — gdzie powstają opóźnienia, kolejki, poprawki i przekazania pracy utrudniające przewidywalne dostarczanie.
-3. **Organizacja, odpowiedzialność i współpraca** — czy zakres odpowiedzialności jest jasny i jak zależności między zespołami wpływają na wyniki.
-4. **Przywództwo, decyzje i priorytety** — jak ustalane są priorytety oraz podejmowane decyzje dotyczące ryzyka, długu technicznego i inwestycji.
-5. **Ludzie, kompetencje i obciążenie** — jak obciążenie pracą, rozwój kompetencji i zależność od pojedynczych osób wpływają na działanie zespołów.
+1. **Niezawodność i ryzyko operacyjne** — reagowanie na awarie, ryzyka i wyciąganie wniosków.
+2. **Dostarczanie oprogramowania i przepływ pracy** — opóźnienia, kolejki, poprawki i przekazania zadań.
+3. **Organizacja, odpowiedzialność i współpraca** — zakres odpowiedzialności i zależności między zespołami.
+4. **Przywództwo, decyzje i priorytety** — ustalanie priorytetów i decyzje o inwestycjach.
+5. **Ludzie, kompetencje i obciążenie** — obciążenie, rozwój umiejętności i zależność od pojedynczych osób.
 
 # Co otrzymujesz?
 
-- **Raport PDF** do 14 dni po ostatnim spotkaniu diagnostycznym. Zawiera podsumowanie obserwacji i kontekstu, wskazuje ograniczenia dostępnych informacji oraz oddziela ustalenia od hipotez.
-- **Priorytety i rekomendacje**, które pomagają zdecydować, czym zająć się najpierw.
-- **Propozycję pierwszych kroków na 30/60/90 dni**, z sugerowaną kolejnością, zależnościami i sygnałami, które można obserwować.
-- **Trzy spotkania kontrolne**, każde trwające około godziny, po 30, 60 i 90 dniach od zakończenia diagnozy. To czas na omówienie postępów i przeszkód.
+- **Raport PDF** z podsumowaniem obserwacji i kontekstu, ograniczeniami dostępnych informacji oraz rozróżnieniem ustaleń i hipotez. Otrzymujesz go do 14 dni po ostatnim spotkaniu diagnostycznym.
+- **Plan działań na 30/60/90 dni** z priorytetowymi rekomendacjami, kolejnością, zależnościami i sygnałami do obserwowania.
+- **Trzy spotkania kontrolne**, każde trwające około godziny, poświęcone postępom i przeszkodom.
 
 Diagnoza ma ułatwić podejmowanie decyzji, ale nie gwarantuje poprawy niezawodności, tempa dostarczania ani wyników finansowych. Twoja organizacja decyduje, które rekomendacje wdrożyć, i odpowiada za ich realizację.
 
-# Zakres i cena
+# Zakres, cena i harmonogram
 
-Pilotaż ma jasno określony zakres: jeden zespół do 10 osób, wszystkie pięć obszarów, diagnoza trwająca 2–4 tygodnie, raport PDF i trzy spotkania kontrolne.
+Pilotaż obejmuje wszystkie pięć obszarów i **jeden zespół do 10 osób**. Diagnoza trwa orientacyjnie **2–4 tygodnie**; raport otrzymujesz do 14 dni po ostatnim spotkaniu. Trzy godzinne spotkania kontrolne odbywają się po 30, 60 i 90 dniach od zakończenia diagnozy.
 
 <div class="cooperation-price">
-  <p><strong>14 000 zł netto</strong> przy akceptacji oferty lub podpisaniu umowy do 31 stycznia 2027 r.</p>
-  <p><strong>27 000 zł netto</strong> od 1 lutego 2027 r.</p>
+  <p><strong>14 000 zł netto</strong> przy akceptacji oferty lub podpisaniu umowy do 28 lutego 2027 r., niezależnie od terminu rozpoczęcia diagnozy.</p>
+  <p><strong>27 000 zł netto</strong> od 1 marca 2027 r.</p>
 </div>
 
-Cena 14 000 zł netto obowiązuje, jeśli zaakceptujesz ofertę lub podpiszesz umowę do 31 stycznia 2027 r. Termin rozpoczęcia diagnozy może być późniejszy. Większy zespół lub inny zakres wymaga osobnego uzgodnienia przed rozpoczęciem współpracy.
+Większy zespół lub inny zakres wymaga osobnego uzgodnienia przed rozpoczęciem współpracy.
+
+Cena obejmuje diagnozę i spotkania kontrolne. Nie obejmuje wdrażania rekomendacji.
 
 # Jak przebiega współpraca?
 
-1. **Bezpłatna rozmowa.** Omawiamy sytuację i to, co chcesz ustalić. Sprawdzamy, czy pilotaż pasuje do Twoich potrzeb. Po rozmowie możesz zdecydować, czy chcesz przejść dalej.
-2. **Uzgodnienie zakresu i terminów.** Ustalamy, kto weźmie udział, harmonogram spotkań i zasady udostępniania informacji.
-3. **Diagnoza.** Praca trwa orientacyjnie 2–4 tygodnie. Dokładny harmonogram zależy od dostępności uczestników.
-4. **Raport.** Otrzymujesz raport PDF do 14 dni po ostatnim spotkaniu diagnostycznym.
-5. **Spotkania kontrolne.** Spotykamy się na około godzinę po 30, 60 i 90 dniach od zakończenia diagnozy.
+1. **Rozmowa wstępna.** Omawiamy Twoją sytuację i sprawdzamy, czy diagnoza odpowiada na Twoje potrzeby. Nie zobowiązuje do dalszej współpracy.
+2. **Uzgodnienie zakresu.** Ustalamy zespół, uczestników, terminy i zasady udostępniania informacji.
+3. **Diagnoza.** Analizujemy uzgodniony kontekst w pięciu obszarach.
+4. **Raport i dalsze kroki.** Omawiamy ustalenia, postępy i przeszkody podczas spotkań kontrolnych.
 
 <figure class="cooperation-process-figure">
   <img src="/assets/images/diagnosis_pl.png" alt="Pięć etapów: rozmowa wstępna, uzgodnienie zakresu, diagnoza trwająca 2–4 tygodnie, raport i priorytety oraz spotkania kontrolne po 30, 60 i 90 dniach." loading="lazy" decoding="async">
   <figcaption>Proces współpracy w skrócie.</figcaption>
 </figure>
 
-# Harmonogram
-
-Etap diagnozy trwa orientacyjnie **2–4 tygodnie**. Raport otrzymujesz do 14 dni po ostatnim spotkaniu diagnostycznym. Spotkania kontrolne odbywają się po 30, 60 i 90 dniach od zakończenia diagnozy. Harmonogram potwierdzamy przed rozpoczęciem.
-
 # O autorze
 
-Grzegorz Adamowicz ma ponad 15 lat doświadczenia w IT. Pracował w obszarach administracji systemami, programowania backendu, architektury systemów oraz Site Reliability Engineering. Prowadził także inicjatywę DevOps i zajmował się rozwojem zespołów, współpracą z interesariuszami, planowaniem zasobów oraz rozwojem ludzi.
-
-Jest współautorem książki *The Linux DevOps Handbook*, autorem ponad 20 publikacji technicznych w magazynie *IT Professional* oraz organizatorem wydarzeń technologicznych. To doświadczenie łączy techniczne rozumienie systemów z perspektywą decyzji i sposobu pracy zespołów.
+Grzegorz Adamowicz ma ponad 15 lat doświadczenia w IT — od administracji systemami i programowania backendu po architekturę systemów i Site Reliability Engineering. Prowadził inicjatywę DevOps i pracował nad rozwojem zespołów oraz współpracą z interesariuszami. Jest współautorem *The Linux DevOps Handbook*, autorem ponad 20 publikacji w *IT Professional* i organizatorem wydarzeń technologicznych.
 
 # FAQ
 
-## Co obejmuje bezpłatna rozmowa?
+## Co obejmuje rozmowa wstępna?
 
-Rozmawiamy o Twojej sytuacji i oczekiwaniach, a następnie sprawdzamy, czy diagnoza jest odpowiednią formą współpracy. To nie jest pełna konsultacja ani obietnica gotowego rozwiązania. Nie zobowiązuje do rozpoczęcia projektu.
+Omawiamy Twoją sytuację i oczekiwania, a następnie sprawdzamy, czy diagnoza jest odpowiednią formą współpracy. Rozmowa nie jest konsultacją ani zobowiązaniem do rozpoczęcia projektu.
 
-## Kto powinien wziąć udział i ile czasu trzeba zarezerwować?
+## Kto powinien wziąć udział?
 
-Pilotaż obejmuje jeden zespół do 10 osób. Przed rozpoczęciem ustalamy uczestników i terminy spotkań. Każde z trzech spotkań kontrolnych trwa około godziny. Harmonogram diagnozy zależy od uzgodnionego zakresu i dostępności uczestników.
+Diagnoza obejmuje jeden zespół do 10 osób. Przed rozpoczęciem ustalamy uczestników i terminy. Każde spotkanie kontrolne trwa około godziny.
 
 ## Czy potrzebny jest dostęp do produkcji lub dane wrażliwe?
 
@@ -102,10 +84,6 @@ Nie zakładamy dostępu do systemów produkcyjnych ani danych wrażliwych. Przed
 ## Czy diagnoza jest audytem technicznym lub oceną pracowników?
 
 Nie. Analizujemy sposób działania organizacji z uwzględnieniem kontekstu technicznego. To nie jest przegląd kodu, test bezpieczeństwa, audyt infrastruktury ani ocena poszczególnych osób.
-
-## Kto wdraża rekomendacje?
-
-Twoja organizacja decyduje, które rekomendacje wdrożyć, i odpowiada za ich realizację. Trzy spotkania kontrolne służą omówieniu postępów i przeszkód. Wdrożenie nie jest częścią pilotażu.
 
 ## Czy podasz nazwę naszej organizacji lub użyjesz jej logo?
 
